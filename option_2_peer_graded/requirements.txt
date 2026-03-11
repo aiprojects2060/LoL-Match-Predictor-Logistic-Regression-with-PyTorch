@@ -1,0 +1,9 @@
+streamlit>=1.32.0
+pandas
+scikit-learn
+matplotlib
+seaborn
+torch
+torchvision
+torchaudio
+requests
